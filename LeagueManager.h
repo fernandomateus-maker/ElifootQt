@@ -3,6 +3,7 @@
 
 #include "Models.h"
 #include <QVector>
+#include <QStringList>
 
 struct Fixture {
     int homeIndex;
