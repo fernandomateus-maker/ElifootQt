@@ -121,7 +121,7 @@ void MainWindow::setupUI() {
 
     marketTable = new QTableWidget(0, 4, this);
     QStringList marketHeaders;
-    marketHeaders << "Jogador" << "Posicao" << "Forca" << "Preco (Contos)";
+    marketHeaders << "Jogador" << "Posicao" << "Forca" << "Preco (Euros)";
     marketTable->setHorizontalHeaderLabels(marketHeaders);
     marketTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     marketTable->setSelectionMode(QAbstractItemView::SingleSelection);
@@ -246,7 +246,7 @@ void MainWindow::onBuyPlayer() {
 void MainWindow::refreshAllViews() {
     const Team &myTeam = league.getTeams()[league.getPlayerTeamIndex()];
     headerLabel->setText(
-        QString("Clube: %1 | Forca Titular: %2 | Caixa: %3 Contos | Jornada: %4/%5")
+        QString("Clube: %1 | Forca Titular: %2 | Caixa: %3 Euros | Jornada: %4/%5")
         .arg(myTeam.name)
         .arg(myTeam.getOverallStrength())
         .arg(myTeam.budget)
